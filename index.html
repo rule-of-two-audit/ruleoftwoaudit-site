@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <title>Rule-of-Two Audit | Free n8n workflow check | Human approval steps</title>
   <meta name="description" content="Nobody approved. It ran anyway. Start with a free browser-based check that flags where actions in your n8n workflow may run without human approval. No signup.">
@@ -28,6 +28,26 @@
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
+
+  <aside class="fl-banner" id="fl-countdown" data-target="2027-01-07T17:00:00Z" aria-label="RuleOfTwo first look countdown">
+    <div class="wrap fl-inner">
+      <div class="fl-copy">
+        <p class="fl-title">RuleOfTwo <span>&mdash; First look</span></p>
+        <p class="fl-before">A new defense for AI agents.</p>
+        <p class="fl-after" hidden>First look day. Follow us on X and YouTube for updates.</p>
+        <p class="fl-date">January 7, 2027 &middot; 18:00 CET &middot; 17:00 UTC</p>
+        <p class="fl-status">App in development &middot; Not a release date</p>
+      </div>
+      <div class="fl-timer" id="fl-timer" role="timer" aria-live="off" hidden>
+        <div class="fl-unit"><b id="fl-d">&ndash;</b><span>Days</span></div>
+        <div class="fl-unit"><b id="fl-h">&ndash;</b><span>Hours</span></div>
+        <div class="fl-unit"><b id="fl-m">&ndash;</b><span>Minutes</span></div>
+        <div class="fl-unit"><b id="fl-s">&ndash;</b><span>Seconds</span></div>
+      </div>
+      <p class="fl-follow"><span>Follow:</span> <a href="https://x.com/ruleoftwoaudit">X</a> <a href="https://www.youtube.com/@RuleOfTwoAudit">YouTube</a></p>
+    </div>
+  </aside>
+
 
   <header class="site-header">
     <div class="wrap header-inner">
@@ -133,5 +153,6 @@
       <div class="footer-bottom">Rule-of-Two Audit is an independent service and is not affiliated with n8n. To report a security issue privately, see our <a href="https://github.com/rule-of-two-audit/n8n-approval-gate-bench/blob/main/SECURITY.md?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">security policy</a>.</div>
     </div>
   </footer>
+  <script src="assets/countdown.js" defer></script>
 </body>
 </html>
