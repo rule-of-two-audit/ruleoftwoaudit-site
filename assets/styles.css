@@ -285,3 +285,12 @@ div.retention { margin-bottom: 24px; }
   .fl-unit b { font-size: 1.3rem; }
 }
 
+
+/* Privacy pages */
+.legal h1 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); margin-bottom: 18px; }
+.legal h2 { font-size: clamp(1.45rem, 2.6vw, 1.9rem); margin: 2.2rem 0 0.8rem; }
+.legal-wrap { max-width: 820px; margin-left: max(32px, calc((100% - 1160px) / 2)); }
+.legal-eyebrow { margin-bottom: 14px; }
+.legal-sub { color: var(--muted); font-family: var(--mono); font-size: .9rem; }
+.social-list { flex-wrap: wrap; }
+@media (max-width: 780px) { .legal-wrap { margin-left: auto; } }
