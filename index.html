@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <title>Rule-of-Two Audit | Free n8n workflow check | Human approval steps</title>
-  <meta name="description" content="Nobody approved. It ran anyway. Start with a free browser-based check that flags where actions in your n8n workflow may run without human approval. No signup.">
+  <title>RuleOfTwo | Nobody approved. It ran anyway. | Free check for AI agents</title>
+  <meta name="description" content="Nobody approved. It ran anyway. RuleOfTwo is the app for all your AI agents, coming soon on Android and iOS. Start today with the free browser check that flags where an action may run without human approval.">
   <link rel="canonical" href="https://ruleoftwoaudit.com/">
-  <meta name="theme-color" content="#1b1e27">
+  <meta name="theme-color" content="#14161e">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rule-of-Two Audit">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Nobody approved. It ran anyway. | Rule-of-Two Audit">
-  <meta property="og:description" content="In a controlled SMTP test on n8n 2.50.20, a browser-like request made by a program was recorded as approval, and the action ran.">
+  <meta property="og:title" content="Nobody approved. It ran anyway. | RuleOfTwo">
+  <meta property="og:description" content="The RuleOfTwo app for all your AI agents is coming soon on Android and iOS. Free check today: it flags where an action may run without human approval.">
   <meta property="og:url" content="https://ruleoftwoaudit.com/">
   <meta property="og:image" content="https://ruleoftwoaudit.com/assets/og-image.png?v=d714c968c0c3">
   <meta property="og:image:type" content="image/png">
@@ -25,111 +25,253 @@
   <meta name="twitter:image:alt" content="Rule-of-Two Audit. Nobody approved. It ran anyway. Controlled SMTP test · n8n 2.50.20.">
   <link rel="icon" type="image/png" href="assets/owl_avatar_512.png">
   <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/home.css">
 </head>
-<body id="top">
+<body id="top" class="home">
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <aside class="fl-banner" id="fl-countdown" data-target="2027-01-07T17:00:00Z" aria-label="RuleOfTwo first look countdown">
-    <div class="wrap fl-inner">
-      <div class="fl-copy">
-        <p class="fl-title">RuleOfTwo <span>&mdash; First look</span></p>
-        <p class="fl-before">A new defense for AI agents.</p>
-        <p class="fl-after" hidden>First look day. Follow us on X and YouTube for updates.</p>
-        <p class="fl-date">January 7, 2027 &middot; 18:00 CET &middot; 17:00 UTC</p>
-        <p class="fl-status">App in development &middot; Not a release date</p>
-      </div>
-      <div class="fl-timer" id="fl-timer" role="timer" aria-live="off" hidden>
-        <div class="fl-unit"><b id="fl-d">&ndash;</b><span>Days</span></div>
-        <div class="fl-unit"><b id="fl-h">&ndash;</b><span>Hours</span></div>
-        <div class="fl-unit"><b id="fl-m">&ndash;</b><span>Minutes</span></div>
-        <div class="fl-unit"><b id="fl-s">&ndash;</b><span>Seconds</span></div>
-      </div>
-      <p class="fl-follow"><span>Follow:</span> <a href="https://x.com/ruleoftwoaudit">X</a> <a href="https://www.youtube.com/@RuleOfTwoAudit">YouTube</a></p>
-    </div>
-  </aside>
-
-
-  <header class="site-header">
+  <header class="site-header home-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top"><img src="assets/owl_avatar_512.png" width="44" height="44" alt=""><span>Rule-of-Two Audit</span></a>
+      <a class="brand" href="#top"><img src="assets/owl_avatar_512.png" width="44" height="44" alt=""><span>RuleOfTwo</span></a>
       <nav aria-label="Main">
-        <ul class="nav-list">
-          <li><a href="#check">What it checks</a></li>
-          <li><a href="#test">About the test</a></li>
-          <li><a href="https://rule-of-two-audit.github.io/n8n-approval-gate-bench/sample-report.html?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">Sample report</a></li>
-          <li><a href="https://rule-of-two-audit.github.io/n8n-approval-gate-bench/sanitizer.html?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">Free check</a></li>
-          <li><a href="#contact">Contact</a></li>
+        <ul class="nav-list home-nav">
+          <li><a href="#problem">The problem</a></li>
+          <li><a href="#app">The app</a></li>
+          <li><a href="#free-check">Free check</a></li>
+          <li><a href="#kit">n8n kit</a></li>
+          <li><a href="#test">The test</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#follow">Follow</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-title">
+    <!-- 1. Hero -->
+    <section class="hero home-hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">n8n human approval steps</p>
+          <p class="eyebrow">Human approval for AI agents</p>
           <h1 id="hero-title">Nobody approved. <span>It ran anyway.</span></h1>
-          <p class="evidence">In a controlled SMTP test on n8n 2.50.20, a browser-like request made by a program was recorded as approval, and the action ran.</p>
-          <p class="hero-offer">Start with our free browser-based workflow check. It flags potential risks; it is not a runtime test of your workflow.</p>
+          <p class="hero-offer">AI agents and automations that send, pay or delete need a real human yes. RuleOfTwo puts that yes where it belongs: before the action.</p>
           <div class="actions">
             <a class="button button-primary" href="https://rule-of-two-audit.github.io/n8n-approval-gate-bench/sanitizer.html?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">Run the free check</a>
-            <a class="button button-outline" href="https://rule-of-two-audit.github.io/n8n-approval-gate-bench/sample-report.html?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">See a sample report</a>
+            <a class="button button-outline" href="#app">See the app</a>
           </div>
-          <p class="small hero-note">Sample report: a synthetic example, not a customer engagement.</p>
+          <ul class="hero-points" aria-label="Free check at a glance">
+            <li>Free</li>
+            <li>No signup</li>
+            <li>Runs in your browser</li>
+          </ul>
         </div>
         <div class="hero-art">
-          <img src="assets/owl_avatar_512.png" width="512" height="512" alt="Rule-of-Two Audit owl" fetchpriority="high">
+          <img src="assets/owl_avatar_512.png" width="512" height="512" alt="The RuleOfTwo owl holding up a stop sign" fetchpriority="high">
         </div>
       </div>
-      <div class="wrap">
-        <div class="hero-bottom">
-          <p>No signup. It runs in your browser.</p>
-          <p>Paid audits are not open for orders yet.</p>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="check" aria-labelledby="check-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="check-title">What the free check does</h2>
-        </div>
-        <p class="audit-lead">It runs in your browser, with no signup, and shows where risks may be, including actions that may run without human approval.</p>
-        <div class="audit-grid">
-          <div class="feature">
-            <p>It flags potential risks; it is not a runtime test of your workflow.</p>
+        <aside class="fl-banner hero-countdown" id="fl-countdown" data-target="2027-01-07T17:00:00Z" aria-label="RuleOfTwo first look countdown">
+          <div class="fl-inner">
+            <div class="fl-copy">
+              <p class="fl-title">RuleOfTwo <span>&mdash; First look</span></p>
+              <p class="fl-before">The app for all your AI agents. Coming soon on Android and iOS.</p>
+              <p class="fl-after" hidden>First look day. Follow us on X and YouTube for updates.</p>
+              <p class="fl-date">January 7, 2027 &middot; 18:00 CET &middot; 17:00 UTC</p>
+            </div>
+            <div class="fl-timer" id="fl-timer" role="timer" aria-live="off" hidden>
+              <div class="fl-unit"><b id="fl-d">&ndash;</b><span>Days</span></div>
+              <div class="fl-unit"><b id="fl-h">&ndash;</b><span>Hours</span></div>
+              <div class="fl-unit"><b id="fl-m">&ndash;</b><span>Minutes</span></div>
+              <div class="fl-unit"><b id="fl-s">&ndash;</b><span>Seconds</span></div>
+            </div>
+            <p class="fl-follow"><span>Follow:</span> <a href="https://x.com/ruleoftwoaudit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">X</a> <a href="https://www.youtube.com/@RuleOfTwoAudit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">YouTube</a></p>
           </div>
-          <div class="feature">
-            <p>It identifies possible risks, not a guarantee of security.</p>
-          </div></div>
-        <p class="sample-line"><a class="text-link" href="https://rule-of-two-audit.github.io/n8n-approval-gate-bench/sample-report.html?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">See a sample report</a> — a synthetic example, not a customer engagement.</p>
+        </aside>
       </div>
     </section>
 
-    <section class="section section-tinted" id="test" aria-labelledby="test-title">
+    <!-- 2. The problem -->
+    <section class="section" id="problem" aria-labelledby="problem-title">
       <div class="wrap">
         <div class="section-head">
+          <p class="eyebrow">The problem</p>
+          <h2 id="problem-title">Actions that go out before anyone says yes</h2>
+          <p class="lead-text">Agents and automations are fast. When a step sends, pays or deletes, speed is only good news if a person actually approved that step.</p>
+        </div>
+        <ul class="card-grid three">
+          <li class="card">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h18v11H3z"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></span>
+            <h3>Send</h3>
+            <p>An email, a message or a post leaves under your name, and nobody signed off on it.</p>
+          </li>
+          <li class="card">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/><path d="M7 14.5h4"/></svg></span>
+            <h3>Pay</h3>
+            <p>A refund, a purchase or a transfer goes through on an approval that no person gave.</p>
+          </li>
+          <li class="card">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M9.5 7V4.5h5V7"/><path d="M6.5 7 7.5 20h9l1-13"/><path d="M10.5 11v5.5M13.5 11v5.5"/></svg></span>
+            <h3>Delete</h3>
+            <p>A record, a file or an account disappears, and the human yes was assumed, not given.</p>
+          </li>
+        </ul>
+        <p class="closing-line">RuleOfTwo is built around one question: <strong>did a person actually approve this action?</strong></p>
+      </div>
+    </section>
+
+    <!-- 3. RuleOfTwo app -->
+    <section class="section section-dark" id="app" aria-labelledby="app-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The app</p>
+          <h2 id="app-title">RuleOfTwo app <span class="pill pill-soon">Coming soon</span></h2>
+          <p class="lead-text">For all your AI agents, not just n8n. First look on <strong>7 January 2027, 18:00 CET</strong>.</p>
+        </div>
+
+        <h3 class="phase-title">First phase</h3>
+        <ul class="card-grid two">
+          <li class="platform-card">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M10.5 18.5h3"/></svg></span>
+            <div>
+              <h4>Android</h4>
+              <p class="platform-status status-soon">Coming soon</p>
+            </div>
+          </li>
+          <li class="platform-card">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M10.5 18.5h3"/></svg></span>
+            <div>
+              <h4>iOS</h4>
+              <p class="platform-status status-soon">Coming soon</p>
+            </div>
+          </li>
+        </ul>
+
+        <h3 class="phase-title">Second phase</h3>
+        <ul class="card-grid two">
+          <li class="platform-card platform-later">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.8"/><path d="M8.5 20h7M12 16.5V20"/></svg></span>
+            <div>
+              <h4>Windows</h4>
+              <p class="platform-status">Later</p>
+            </div>
+          </li>
+          <li class="platform-card platform-later">
+            <span class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.8"/><path d="M8.5 20h7M12 16.5V20"/></svg></span>
+            <div>
+              <h4>Linux</h4>
+              <p class="platform-status">Later</p>
+            </div>
+          </li>
+        </ul>
+
+        <p class="app-follow">Follow the first look on <a href="https://x.com/ruleoftwoaudit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">X</a> and <a href="https://www.youtube.com/@RuleOfTwoAudit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">YouTube</a>.</p>
+      </div>
+    </section>
+
+    <!-- 4. Free check today -->
+    <section class="section section-tinted" id="free-check" aria-labelledby="free-title">
+      <div class="wrap split">
+        <div>
+          <div class="section-head">
+            <p class="eyebrow">Available today</p>
+            <h2 id="free-title">Free check for your n8n workflows</h2>
+          </div>
+          <p class="lead-text">Paste your exported workflow and see where an action may run without human approval.</p>
+          <ul class="check-list">
+            <li>Runs in your browser</li>
+            <li>No signup</li>
+            <li>Flags where an action may run without human approval</li>
+            <li>Diagnostic only</li>
+          </ul>
+          <div class="actions">
+            <a class="button button-primary" href="https://rule-of-two-audit.github.io/n8n-approval-gate-bench/sanitizer.html?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">Run the free check</a>
+            <a class="button button-dark-outline" href="https://rule-of-two-audit.github.io/n8n-approval-gate-bench/sample-report.html?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">See a sample report</a>
+          </div>
+          <p class="small muted">Sample report: a synthetic example, not a customer engagement.</p>
+        </div>
+        <div class="report-card" aria-hidden="true">
+          <p class="report-top"><span></span><span></span><span></span> Diagnostic report</p>
+          <p class="report-row"><b>Workflow</b> exported JSON</p>
+          <p class="report-row flag"><b>Flag</b> action may run without human approval</p>
+          <p class="report-row"><b>Where</b> approval step &rarr; send</p>
+          <p class="report-foot">Runs locally &middot; nothing uploaded</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. n8n Approval Kit -->
+    <section class="section" id="kit" aria-labelledby="kit-title">
+      <div class="wrap">
+        <div class="kit-card">
+          <div>
+            <p class="eyebrow">For n8n builders</p>
+            <h2 id="kit-title">n8n Approval Kit</h2>
+            <p class="lead-text">The kit for n8n workflows built around a real human approval.</p>
+          </div>
+          <div class="kit-buy">
+            <p class="kit-price">&euro;24</p>
+            <a class="button button-primary" href="https://ruleoftwoaudit.gumroad.com/l/n8n-approval-kit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">Get the kit</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. About the test -->
+    <section class="section section-tinted" id="test" aria-labelledby="test-title">
+      <div class="wrap narrow">
+        <div class="section-head">
+          <p class="eyebrow">The evidence</p>
           <h2 id="test-title">About the controlled test</h2>
         </div>
+        <blockquote class="evidence-quote">
+          <p>In a controlled SMTP test on n8n 2.50.20, a browser-like request made by a program was recorded as approval, and the action ran.</p>
+        </blockquote>
         <div class="scope-copy">
           <p>The result above comes from an isolated test of an SMTP approval step on n8n 2.50.20. No result is claimed for other channels or versions.</p>
-          <p class="caveat">Paid audits are not open for orders yet.</p>
         </div>
       </div>
     </section>
 
-    <div class="wrap updates-note">
-      <p>Paid audits are not open yet; to hear when they open, watch <a href="https://github.com/rule-of-two-audit/n8n-approval-gate-bench/releases">Releases on GitHub</a> or follow <a href="https://x.com/ruleoftwoaudit">@ruleoftwoaudit</a> on X.</p>
-    </div>
-
-    <section class="free-check" id="free-check" aria-labelledby="free-title">
-      <div class="wrap free-inner">
-        <div>
-          <h2 id="free-title">Start with our free workflow check.</h2>
-          <p>It runs in your browser, with no signup, and shows where risks may be.</p>
+    <!-- 7. FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions, answered</h2>
         </div>
-        <a class="button button-primary" href="https://rule-of-two-audit.github.io/n8n-approval-gate-bench/sanitizer.html?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">Free check</a>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Is RuleOfTwo affiliated with n8n?</summary>
+            <p>No. RuleOfTwo is an independent service and is not affiliated with n8n.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does the free check upload my workflow?</summary>
+            <p>No. It runs locally in your browser.</p>
+          </details>
+          <details class="faq-item">
+            <summary>When is the app available?</summary>
+            <p>First look on 7 January 2027. Android and iOS first, Windows and Linux later.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Follow -->
+    <section class="section section-dark" id="follow" aria-labelledby="follow-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">Stay close</p>
+          <h2 id="follow-title">Follow RuleOfTwo</h2>
+          <p class="lead-text">Updates on the app, the first look and new checks.</p>
+        </div>
+        <ul class="follow-grid">
+          <li><a href="https://x.com/ruleoftwoaudit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231"><span>X</span><small>@ruleoftwoaudit</small></a></li>
+          <li><a href="https://www.youtube.com/@RuleOfTwoAudit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231"><span>YouTube</span><small>@RuleOfTwoAudit</small></a></li>
+          <li><a href="https://ruleoftwoaudit.hashnode.dev?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231"><span>Blog</span><small>Hashnode</small></a></li>
+          <li><a href="https://github.com/rule-of-two-audit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231"><span>GitHub</span><small>rule-of-two-audit</small></a></li>
+        </ul>
+        <p class="follow-contact">Contact: <a href="mailto:hello@ruleoftwoaudit.com">hello@ruleoftwoaudit.com</a></p>
       </div>
     </section>
   </main>
@@ -138,10 +280,11 @@
     <div class="wrap">
       <div class="footer-inner">
         <div>
-          <a class="brand" href="#top"><img src="assets/owl_avatar_512.png" width="44" height="44" alt="" loading="lazy"><span>Rule-of-Two Audit</span></a>
+          <a class="brand" href="#top"><img src="assets/owl_avatar_512.png" width="44" height="44" alt="" loading="lazy"><span>RuleOfTwo</span></a>
           <p class="contact-line">Contact: <a href="mailto:hello@ruleoftwoaudit.com">hello@ruleoftwoaudit.com</a></p>
+          <p class="footer-tags">#NobodyApproved #RuleOfTwoAudit</p>
         </div>
-        <nav aria-label="Social">
+        <nav aria-label="Footer">
           <ul class="social-list">
             <li><a href="https://x.com/ruleoftwoaudit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">X</a></li>
             <li><a href="https://www.youtube.com/@RuleOfTwoAudit?utm_source=website&amp;utm_medium=site&amp;utm_campaign=launch1231">YouTube</a></li>
@@ -157,5 +300,7 @@
     </div>
   </footer>
   <script src="assets/countdown.js" defer></script>
+  <!-- Private visit counter placeholder (GoatCounter, visible to the team only). Not active in this version.
+       Add later, self-hosted or allowed by the CSP: <script data-goatcounter="..." async src="..."></script> -->
 </body>
 </html>
